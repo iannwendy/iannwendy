@@ -1,10 +1,7 @@
 > [!WARNING]
-> Man cannot obtain anything without first sacrificing something. In order to
-> obtain anything, something of equal value is required. That is
-> _Alchemy's Law of Equivalent Exchange_. At the time we believed that to be
-> the true way of the world.
+> A man who dares to waste one hour of time has not discovered _the value of life_.
 >
-> ― ***Alphonse Elric***
+> ― ***Charles Darwin***
 
 ---
 
